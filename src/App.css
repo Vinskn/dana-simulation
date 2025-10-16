@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme{
+    --color-bg: #EDF2F9;
+    --color-left: #3587F4;
+    --color-bubble: #4594FC;
+    --color-desc: #CFE3FC;
+    --color-loginJdl: #344050;
+    --color-loginTxt: #5E6E82;
+    --color-btn: #2569C3;
+}
+
+@layer utilities {
+  .clip-ellipse {
+    clip-path: ellipse(77% 49% at 70% 14%);
+  }
+}
